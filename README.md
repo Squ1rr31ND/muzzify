@@ -5,6 +5,7 @@ A Flutter app for searching tracks in Yandex Music.
 [![Dart Version](https://img.shields.io/badge/dart-3%2B-blue?style=for-the-badge)](https://dart.dev)
 [![Flutter](https://img.shields.io/badge/flutter-purple?style=for-the-badge)](https://flutter.dev)
 [![Latest Release](https://img.shields.io/github/v/release/Squ1rr31ND/muzzify?style=for-the-badge&label=Latest%20Release)](https://github.com/Squ1rr31ND/muzzify/releases/latest)
+[![Total Downloads](https://img.shields.io/github/downloads/Squ1rr31ND/muzzify/total?style=for-the-badge&color=teal)](https://github.com/Squ1rr31ND/muzzify/releases)
 [![License](https://img.shields.io/badge/license-MIT-green?style=for-the-badge)](LICENSE)
 
 🔗 [Читать на русском / Read in Russian](README_RU.md)
